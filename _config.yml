@@ -15,7 +15,7 @@ locale                   : "en-US"
 title                    : "Baizhi Song"
 title_separator          : "-"
 name                     : &name "Baizhi Song"
-description              : &description "PhD candidate in Management Science and Operations at London Business School"
+description              : &description "Assistant Professor in Operations and Information Management at University of Wisconsin–Madison"
 url                      : https://baizhi-song.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Baizhi-Song/baizhi-song.github.io"
@@ -28,12 +28,12 @@ author:
   avatar           : "Baizhi_Song_2023_Oct_small.jpg"
   name             : "Baizhi Song (宋佰秩)"
 
-  bio: "PhD candidate,\nManagement Science and Operations,\nLondon Business School"
+  bio: "Assistant Professor,\nOperations and Information Management,\nUniversity of Wisconsin–Madison"
 
-  location         : "London, UK"
-  employer         : "London Business School"
+  location         : "Madison, WI, USA"
+  employer         : "University of Wisconsin–Madison"
   uri              : # URL
-  email            : "bsong@london.edu"
+  email            : "baizhi.song at wisc.edu"
 
 
   # Academic websites

@@ -16,12 +16,12 @@ header:
   With Dick den Hertog, Jean Pauphilet, Bruno Sainte-Rose and Yannick Pham 
 
   <!-- [(The Ocean Cleanup)](https://theoceancleanup.com/) -->
+  - Winner, *INFORMS ENRE Best Publication Award in Environment and Sustainability (2026)*
   - Winner, *MSOM Student Paper Competition (2025)*
   - Runner-Up, *MSOM Society Award for Responsible Research in Operations Management (2025)*
   - Finalist, *Best OM Paper in Operations Research Award (2025)*
   - Third Prize, *INFORMS Innovative Applications in Analytics Award (2025)*
   - Honorable Mention, *INFORMS Doing Good with Good OR Student Paper Competition (2024)*
-  - Presented at *MSOM Sustainable Operations SIG Conference (2024)*
   - Winner, *POMS College of Sustainable Operations Student Paper Competition (2024)*
   - Honorable Mention, *INFORMS Transportation Science and Logistics Best Student Paper Award (2023)*
 

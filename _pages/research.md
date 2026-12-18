@@ -58,15 +58,16 @@ header:
 <!-- - **Operationalizing Experimental Design: Data Collection for Remote Ocean Monitoring**   -->
 - **[Operationalizing Experimental Design: Data Collection for Remote Ocean Monitoring](https://optimization-online.org/2025/03/optimal-experimental-design-with-routing-constraints/)**  
 <a href="https://optimization-online.org/2025/03/optimal-experimental-design-with-routing-constraints/" style="display: inline-block; padding: 2px 4px; font-size: 16px; color: white; background-color: #52acc8; text-align: center; text-decoration: none; border-radius: 4px;">Preprint</a>  
-*Under Review at Manufacturing & Service Operations Management*, 2025, with Jean Pauphilet 
+*Under Revision*, with Jean Pauphilet 
+
+- **[Generating a Diverse Set of Near-Optimal Solutions: Why and How](https://arxiv.org/abs/2612.13213)**
+<a href="https://arxiv.org/abs/2612.13213" style="display: inline-block; padding: 2px 4px; font-size: 16px; color: white; background-color: #52acc8; text-align: center; text-decoration: none; border-radius: 4px;">Preprint</a> 
+*Under Revision*, with Dick den Hertog, Jean Pauphilet, and Justin Starreveld
 
 ## Work in Progress
 
 - **Moving Fast and Slow: Speed Optimization for Ocean Cleanup Operations**  
 With Jean Pauphilet 
-
-- **Calculating a Diverse Set of Near-Optimal Solutions: Why and How?**  
-With Dick den Hertog, Jean Pauphilet, and Justin Starreveld
 
 - **Designing Wildfire-Aware Powerlines as Stochastic Bottleneck Problem**  
 With Jean Pauphilet and Guillermo Rein
